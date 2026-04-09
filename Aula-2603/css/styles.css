@@ -26,13 +26,14 @@ body {
 ol, ul {
     list-style: none;
 }
-
 .container {
     background-color: var(--color-grey-800);
     color: var(--color-white);
-    width: 510px;
+    width: 400px;
     text-align: center;
-    padding: var(--spacing-20);
+    padding: var(--spacing-10) var(--spacing-20);
+    margin: 10px auto;
+    border-radius: 8px;
 }
 
 .container img {
