@@ -1,0 +1,90 @@
+/* Variáveis CSS */
+:root {
+    --color-green: hsl(75, 94%, 57%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-grey-700: hsl(0, 0%, 20%);
+    --color-grey-800: hsl(0, 0%, 12%);
+    --color-grey-900: hsl(0, 0%, 8%);
+    --spacing-10: 10px;
+    --spacing-20: 20px;
+
+}
+
+/* Reset CSS - usamos o seletor universal * asterisco === todos os elementos da página */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-grey-900);
+    font-family: "Inter", sans-serif;
+}
+
+ol, ul {
+    list-style: none;
+}
+
+.container {
+    background-color: var(--color-grey-800);
+    color: var(--color-white);
+    width: 510px;
+    text-align: center;
+    padding: var(--spacing-20);
+}
+
+.container img {
+    border-radius: 50%;
+    border: 3px solid var(--color-white);
+    transition: .5s;
+}
+
+.container:hover img {
+    border-color: var(--color-green);
+    scale: 1.1;
+    /* rotate: 1440deg; */
+}
+
+.container h1 {
+    font-size: 38px;
+    font-weight: 300;
+    margin-block: var(--spacing-10);
+
+}
+
+.container h2 {
+    color: var(--color-green);
+    font-size: 26px;
+    font-weight: 200;
+    margin-bottom: var(--spacing-10);
+}
+
+.container p {
+    font-size: 13px;
+    font-weight: 200;
+    margin-block: var(--spacing-20);
+}
+
+.social li {
+    background-color: var(--color-grey-700);
+    margin-block: var(--spacing-20);
+    border-radius: 8px;
+    
+}
+
+.social a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    display: block;
+    padding-block: var(--spacing-10);
+    border-radius: 8px;
+}
+
+.social a:hover {
+    background-color: var(--color-green);
+    color: var(--color-grey-900);
+}
